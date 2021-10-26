@@ -1,3 +1,4 @@
+``` javascript
 import 
 
 styled component
@@ -9,3 +10,4 @@ functions
 component
 
 export
+```
