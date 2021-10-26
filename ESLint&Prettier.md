@@ -1,5 +1,5 @@
 1. ESLint
-[FE]
+- [FE]
 ``` javascript
 //.eslintrc.js
 module.exports = {
@@ -26,7 +26,7 @@ module.exports = {
   },
 };
 ```
-[BE]
+- [BE]
 ``` javascript
 module.exports = {
   env: {
