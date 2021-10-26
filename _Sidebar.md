@@ -8,7 +8,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맥">React 코드 포맷</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ESLint&Prettier">ESLint&Prettier</a></li>
 </ul>
-<h1>📝 명세서/h1>
+<h1>📝 명세서</h1>
 <ul>
 </ul>
 <h1>🗂 백로그</h1>
