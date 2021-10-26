@@ -5,7 +5,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/그라운드-룰">그라운드 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략">git 전략</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/네이밍-룰">네이밍 룰</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맥">React 코드 포맷</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맷">React 코드 포맷</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ESLint&Prettier">ESLint&Prettier</a></li>
 </ul>
 <h1>📝 명세서</h1>
