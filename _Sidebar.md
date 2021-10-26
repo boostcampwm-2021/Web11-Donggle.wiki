@@ -17,12 +17,12 @@
 </ul>
 <h1>🙋‍♂️ 회의록</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/meeting_notes_week1">1주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/meeting_notes_week2">2주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 회의록">1주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 회의록">2주차 회의록</a></li>
 </ul>
 <h1>👯‍♀️ 스크럼</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/daily_scrum">데일리 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/데일리 스크럼">데일리 스크럼</a></li>
 </ul>
 <h1>✍️ 학습 자료</h1>
 <ul>
