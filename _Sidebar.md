@@ -13,6 +13,7 @@
 </ul>
 <h1>🗂 백로그</h1>
 <ul>
+  <li><a href="https://docs.google.com/spreadsheets/d/1dt-VD4Iwxucy0ygJFUK-5dqbiBJOHNPNBY00G2yfRPo/edit#gid=0">백로그 스프레드 시트</a></li>
 </ul>
 <h1>🙋‍♂️ 회의록</h1>
 <ul>
