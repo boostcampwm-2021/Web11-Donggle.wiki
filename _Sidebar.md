@@ -22,6 +22,7 @@
 </ul>
 <h1>👯‍♀️ 스크럼</h1>
 <ul>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/daily_scrum">데일리 스크럼</a></li>
 </ul>
 <h1>✍️ 학습 자료</h1>
 <ul>
