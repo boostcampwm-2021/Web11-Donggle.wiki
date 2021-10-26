@@ -28,6 +28,7 @@ module.exports = {
 ```
 - [BE]
 ``` javascript
+//.eslintrc.js
 module.exports = {
   env: {
     node: true,
