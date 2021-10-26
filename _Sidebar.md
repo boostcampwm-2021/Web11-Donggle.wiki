@@ -17,7 +17,8 @@
 </ul>
 <h1>🙋‍♂️ 회의록</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/meeting_notes">미팅록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/meeting_notes_week1">1주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/meeting_notes_week2">2주차 회의록</a></li>
 </ul>
 <h1>👯‍♀️ 스크럼</h1>
 <ul>
