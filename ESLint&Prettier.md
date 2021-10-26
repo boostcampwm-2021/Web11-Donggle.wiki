@@ -1,4 +1,5 @@
-1. 중간정검과 아침 피어세션과 린트, 프리티어 설정
+1. ESLint
+[FE]
 ``` javascript
 //.eslintrc.js
 module.exports = {
@@ -25,7 +26,7 @@ module.exports = {
   },
 };
 ```
-
+[BE]
 ``` javascript
 module.exports = {
   env: {
@@ -41,7 +42,7 @@ module.exports = {
   rules: {},
 };
 ```
-
+2. Prettier
 ``` javascript
 // .prettierrc.js
 module.exports = {
