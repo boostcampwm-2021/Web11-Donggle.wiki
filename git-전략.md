@@ -87,21 +87,21 @@
 
 ## 이슈 라벨
 
-- `#55795D` Feat
-- `#0052CC` Fix
-- `#cfd3d7` Refactor
-- `#a2eeef` Design
-- `#2A9825` Docs 
-- `#008672` Test 
-- `#e4e669` Chore 
-- `#d876e3` Deploy
-- `#075D93` FE
-- `#0052cc` BE
-- `#B60205` High
-- `#FBCA04` Middle
-- `#1D76DB` Low
-- `#03C897` 리뷰 요청
-- `#85E459` 리뷰 완료
+- ![#55795D](https://via.placeholder.com/15/55795D/000000?text=+) Feat
+- ![#0052CC](https://via.placeholder.com/15/0052CC/000000?text=+) Feat Fix
+- ![#cfd3d7](https://via.placeholder.com/15/cfd3d7/000000?text=+) Feat Refactor
+- ![#a2eeef](https://via.placeholder.com/15/a2eeef/000000?text=+) Feat Design
+- ![#2A9825](https://via.placeholder.com/15/2A9825/000000?text=+) Feat Docs 
+- ![#008672](https://via.placeholder.com/15/008672/000000?text=+) Feat Test 
+- ![#e4e669](https://via.placeholder.com/15/e4e669/000000?text=+) Feat Chore 
+- ![#d876e3](https://via.placeholder.com/15/d876e3/000000?text=+) Feat Deploy
+- ![#075D93](https://via.placeholder.com/15/075D93/000000?text=+) Feat FE
+- ![#0052cc](https://via.placeholder.com/15/0052cc/000000?text=+) Feat BE
+- ![#B60205](https://via.placeholder.com/15/B60205/000000?text=+) Feat High
+- ![#FBCA04](https://via.placeholder.com/15/FBCA04/000000?text=+) Feat Middle
+- ![#1D76DB](https://via.placeholder.com/15/1D76DB/000000?text=+) Feat Low
+- ![#03C897](https://via.placeholder.com/15/03C897/000000?text=+) Feat 리뷰 요청
+- ![#85E459](https://via.placeholder.com/15/85E459/000000?text=+) Feat 리뷰 완료
 
 <br />
 <br />
