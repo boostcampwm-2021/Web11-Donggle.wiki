@@ -1,9 +1,9 @@
 
 - 테이블
   - User : 사용자 정보 저장
-    - Column: id(PK), oauth_platform_email(NN), 거주지(NN)
+    - Column: id(PK), oauth_platform_email(NN), residence(NN)
   - Rate : 지역 평점 정보 저장 테이블
-    - Column: id(PK), user_id(FK), safety_rate(NN), traffic_rate(NN), food_rate(NN), enter_rate(NN), 거주지(동 단위)(NN), postscript
+    - Column: id(PK), user_id(FK), safety_rate(NN), traffic_rate(NN), food_rate(NN), enter_rate(NN), residence(동 단위)(NN), postscript
   - Article: 게시글 정보 테이블
     - Column: id(PK), user_id(FK), content(NN)
   - Image: 게시글 이미지 테이블
