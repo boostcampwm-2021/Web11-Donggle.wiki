@@ -1,4 +1,3 @@
-## git 전략
 ### Branch 전략
 - 아래의 2가지 그림 참고(최초 1, 2번 진행 후 3번 부터 반복)
 ![git 전략 그림(2)](https://user-images.githubusercontent.com/31230442/139171112-ddc3d296-94d1-4ac6-a0b9-2487e7bb6d0c.png)
