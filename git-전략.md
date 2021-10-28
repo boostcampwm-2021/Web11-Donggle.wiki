@@ -87,7 +87,7 @@
 
 ## 이슈 라벨
 
-- <div style="width: 5px; height: 5px; background-color:#55795D color:white">`#55795D`</div> Feat
+- <span style="background-color:#55795D color:white">`#55795D`</span> Feat
 - `#0052CC` Fix
 - `#cfd3d7` Refactor
 - `#a2eeef` Design
