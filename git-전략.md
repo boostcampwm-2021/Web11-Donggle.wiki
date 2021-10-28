@@ -87,7 +87,7 @@
 
 ## 이슈 라벨
 
-- <span style="--label-r:85;--label-g:121;--label-b:93;--label-h:133;--label-s:17;--label-l:40;">Feat</span> Feat
+- <div style="width: 5px; height: 5px; background-color:#55795D color:white">`#55795D`</div> Feat
 - `#0052CC` Fix
 - `#cfd3d7` Refactor
 - `#a2eeef` Design
