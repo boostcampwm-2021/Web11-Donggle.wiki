@@ -16,6 +16,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ESLint&Prettier">ESLint&Prettier</a></li>
 </ul>
 <h1>📝 명세서</h1>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ERD">ERD</a></li>
 <ul>
 </ul>
 <h1>🗂 백로그</h1>
