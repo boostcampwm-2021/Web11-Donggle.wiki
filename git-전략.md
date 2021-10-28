@@ -87,7 +87,7 @@
 
 ## 이슈 라벨
 
-- `#55795D` Feat
+- <span style="--label-r:85;--label-g:121;--label-b:93;--label-h:133;--label-s:17;--label-l:40;">Feat</span> Feat
 - `#0052CC` Fix
 - `#cfd3d7` Refactor
 - `#a2eeef` Design
