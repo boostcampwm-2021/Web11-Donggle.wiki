@@ -34,4 +34,8 @@
 <h1>✍️ 학습 자료</h1>
 <ul>
 </ul>
+<h1>🚀 기술 스택</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/사용 기술">사용 기술</a></li>
+</ul>
 </ul>
