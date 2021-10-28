@@ -97,9 +97,9 @@
 - `#d876e3` Deploy
 - `#075D93` FE
 - `#0052cc` BE
-- HIGH
-- MIDDLE
-- LOW
+- `#B60205` High
+- `#FBCA04` Middle
+- `#1D76DB` Low
 - `#03C897` 리뷰 요청
 - `#85E459` 리뷰 완료
 
