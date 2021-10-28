@@ -9,7 +9,7 @@
       <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략/#pr-convention">PR 컨벤션</a></li>
       <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략/#issue-convention">Issue 컨벤션</a></li>
       <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략/#이슈-라벨">Issue 라벨</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략/#commit-convention">Commit 컨벤션</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략/#커밋-컨벤션">Commit 컨벤션</a></li>
     </ul>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/네이밍-룰">네이밍 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맷">React 코드 포맷</a></li>
