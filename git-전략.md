@@ -1,4 +1,4 @@
-### Branch 전략
+## Branch 전략
 - 아래의 2가지 그림 참고(최초 1, 2번 진행 후 3번 부터 반복)
 ![git 전략 그림(2)](https://user-images.githubusercontent.com/31230442/139171112-ddc3d296-94d1-4ac6-a0b9-2487e7bb6d0c.png)
 ![git 전략 그림(1)](https://user-images.githubusercontent.com/31230442/139171117-397b2c41-dffb-487e-985c-874135dff903.png)
@@ -32,8 +32,8 @@
     11. 신규 기능, 3번 부터 반복
 ```
 
-### PR Convention
-#### Origin feat/{example} -> Origin dev PR (Squash and Merge)
+## PR Convention
+### Origin feat/{example} -> Origin dev PR (Squash and Merge)
 - PR 제목: `[ISSUE_TAG] Title`
 - PR 내용: 
 ```
@@ -49,7 +49,7 @@
 
 [issue | close] #[ISSUE_NUMBER]
 ```
-#### Origin dev -> Origin main PR (Create and Merge)
+### Origin dev -> Origin main PR (Create and Merge)
 - PR 제목: `[Deploy] dev -> main 반영`
 - PR 내용:
 ```
@@ -57,7 +57,7 @@
 ```
 
 
-### Issue Convention
+## Issue Convention
 - 이슈 제목: `feat/{example} [설명]`
 - 이슈 내용:
 ```
@@ -73,7 +73,7 @@
 (### 스크린 샷)
 ```
 
-### 이슈 라벨
+## 이슈 라벨
 
 - `#55795D` Feat
 - `#0052CC` Fix
@@ -91,7 +91,7 @@
 - `#03C897` 리뷰 요청
 - `#85E459` 리뷰 완료
 
-### 커밋 컨벤션
+## 커밋 컨벤션
 
 ```
 EX) Feat: #12 - 로그인 페이지 레이아웃
