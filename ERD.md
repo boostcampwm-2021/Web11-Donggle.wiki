@@ -1,5 +1,5 @@
 - 그림
-![group_project](https://user-images.githubusercontent.com/31230442/139236864-83156021-1152-4379-b1e4-266339ae97e9.png)
+![group_project](https://user-images.githubusercontent.com/31230442/139237081-a798f212-07d9-42b5-b567-3b6fbf580fe1.png)
 - 테이블
   - User : 사용자 정보 저장
     - Column: id(PK), oauth_platform_email(NN), residence(NN)
