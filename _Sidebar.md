@@ -4,6 +4,10 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/팀-목표">팀 목표</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/그라운드-룰">그라운드 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략">git 전략</a></li>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략#브랜치 전략">브랜치 전략</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/git-전략#PR Convention">PR Convention</a></li>
+    </ul>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/네이밍-룰">네이밍 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맷">React 코드 포맷</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ESLint&Prettier">ESLint&Prettier</a></li>
