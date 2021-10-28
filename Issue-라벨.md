@@ -1,1 +1,15 @@
-ㅁㄴㅇㄹ
+- `#55795D` Feat
+- `#0052CC` Fix
+- `#cfd3d7` Refactor
+- `#a2eeef` Design
+- `#2A9825` Docs 
+- `#008672` Test 
+- `#e4e669` Chore 
+- `#d876e3` Deploy
+- `#075D93` FE
+- `#0052cc` BE
+- `#B60205` High
+- `#FBCA04` Middle
+- `#1D76DB` Low
+- `#03C897` 리뷰 요청
+- `#85E459` 리뷰 완료
