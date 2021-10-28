@@ -10,14 +10,14 @@
     - Column: id(PK), Article_id(FK), url(NN) 
   - Category: 게시글 카테고리 테이블
     - Column: id(PK), Article_id(FK), category(NN)
-  - 기능 명세
-    - User는 oauth 기반 로그인을 할 수 있다.
-    - User는 거주지에 대한 평점을 매길 수 있다.(6개월 1회)
-    - User는 거주지에 대한 N개의 게시글을 남길 수 있다.
-    - 게시글에는 관련 이미지를 3개까지 첨부할 수 있다.
-    - 게시글은 관련 카테고리를 최대 3개까지 설정할 수 있다.
-  - Associations
-    - User - Rate (1:N)
-    - User - Article (1:N)
-    - Article - Image (1:N)
-    - Article - Category (1:N)
+- 기능 명세
+  - User는 oauth 기반 로그인을 할 수 있다.
+  - User는 거주지에 대한 평점을 매길 수 있다.(6개월 1회)
+  - User는 거주지에 대한 N개의 게시글을 남길 수 있다.
+  - 게시글에는 관련 이미지를 3개까지 첨부할 수 있다.
+  - 게시글은 관련 카테고리를 최대 3개까지 설정할 수 있다.
+- Associations
+  - User - Rate (1:N)
+  - User - Article (1:N) 
+  - Article - Image (1:N)
+  - Article - Category (1:N)
