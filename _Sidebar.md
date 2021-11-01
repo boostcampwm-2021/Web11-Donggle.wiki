@@ -44,10 +44,17 @@
 <ul>
     <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 스크럼">1주차 스크럼</a></li>
     <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">2주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">3주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">4주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">5주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">6주차 스크럼</a></li>
 </ul>
 <h1>🧑‍🏫 멘토링 </h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 멘토링">1주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 멘토링">2주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 멘토링">2주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 멘토링">2주차 멘토링</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 멘토링">2주차 멘토링</a></li>
 </ul>
 <h1>✍️ 학습 자료</h1>
