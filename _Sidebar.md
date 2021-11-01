@@ -38,10 +38,10 @@
 </ul>
 <h1>🏃‍♂️ 스프린트</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">2주차 스프린트</a>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">3주차 스프린트</a>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">4주차 스프린트</a>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">5주차 스프린트</a>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">2주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">3주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">4주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">5주차 스프린트</a></li>
     <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">6주차 스프린트</a></li>
 </ul>
 <h1>👯‍♀️ 스크럼</h1>
