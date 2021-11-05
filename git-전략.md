@@ -18,7 +18,7 @@
     3. 기능별 브랜치 생성(feat/{example})
     4. 개인별 작업 브랜치로 이동
       - git checkout feat/{example}
-      - git checkout -b {example}/#?
+      - git checkout -b {example}/#?  (필요 시 선택 사항)
     5. Local 작업 브랜치 코드 수정 및 commit 진행
       - ({example/#??) git add && git commit
     6. Local 기능 브랜치(feat/{example})에 단순 merge
