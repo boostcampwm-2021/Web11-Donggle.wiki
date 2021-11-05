@@ -14,13 +14,14 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/네이밍-룰">네이밍 룰</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/React-코드-포맷">React 코드 포맷</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ESLint&Prettier">ESLint&Prettier</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/기타-코드-포맷">기타 코드 포맷</a></li>
 </ul>
 <h1>📝 명세서</h1>
   <li><a href="https://www.figma.com/file/Jnu0QBCLdbRJ94G5jhzl8F/%EB%8F%99%EB%84%A4%ED%9B%84%EA%B8%B0?node-id=0%3A1">디자인 명세서</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ERD">ERD</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/인프라 구조">인프라 구조</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/프로젝트 폴더 구조">프로젝트 폴더 구조</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/API 명세서">API 명세서</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/인프라-구조">인프라 구조</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/프로젝트-폴더-구조">프로젝트 폴더 구조</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/API-명세서">API 명세서</a></li>
 <ul>
 </ul>
 <h1>🗂 백로그</h1>
@@ -29,38 +30,38 @@
 </ul>
 <h1>🙋‍♂️ 회의록</h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 회의록">1주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 회의록">2주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차 회의록">3주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차 회의록">4주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차 회의록">5주차 회의록</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차 회의록">6주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차-회의록">1주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차-회의록">2주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차-회의록">3주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차-회의록">4주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-회의록">5주차 회의록</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-회의록">6주차 회의록</a></li>
 </ul>
 <h1>🏃‍♂️ 스프린트</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스프린트">2주차 스프린트</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차 스프린트">3주차 스프린트</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차 스프린트">4주차 스프린트</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차 스프린트">5주차 스프린트</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차 스프린트">6주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차-스프린트">2주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차-스프린트">3주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차-스프린트">4주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-스프린트">5주차 스프린트</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-스프린트">6주차 스프린트</a></li>
 </ul>
 <h1>👯‍♀️ 스크럼</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 스크럼">1주차 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 스크럼">2주차 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차 스크럼">3주차 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차 스크럼">4주차 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차 스크럼">5주차 스크럼</a></li>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차 스크럼">6주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차-스크럼">1주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차-스크럼">2주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차-스크럼">3주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차-스크럼">4주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-스크럼">5주차 스크럼</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-스크럼">6주차 스크럼</a></li>
 </ul>
 <h1>🧑‍🏫 멘토링 </h1>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차 멘토링">1주차 멘토링</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차 멘토링">2주차 멘토링</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차 멘토링">3주차 멘토링</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차 멘토링">4주차 멘토링</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차 멘토링">5주차 멘토링</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차 멘토링">6주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차-멘토링">1주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차-멘토링">2주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차-멘토링">3주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차-멘토링">4주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-멘토링">5주차 멘토링</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-멘토링">6주차 멘토링</a></li>
 </ul>
 <h1>✍️ 학습 자료</h1>
 <ul>
@@ -68,6 +69,6 @@
 </ul>
 <h1>🚀 기술 스택</h1>
 <ul>
-    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/사용 기술">사용 기술</a></li>
+    <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/사용-기술">사용 기술</a></li>
 </ul>
 </ul>
