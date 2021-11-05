@@ -63,6 +63,15 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-멘토링">5주차 멘토링</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-멘토링">6주차 멘토링</a></li>
 </ul>
+<h1>🧏‍♂️ 피어세션</h1>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/1주차-피어세션">1주차 피어세션</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/2주차-피어세션">2주차 피어세션</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/3주차-피어세션">3주차 피어세션</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/4주차-피어세션">4주차 피어세션</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/5주차-피어세션">5주차 피어세션</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/6주차-피어세션">6주차 피어세션</a></li>
+</ul>
 <h1>✍️ 학습 자료</h1>
 <ul>
   <li><a href="https://www.notion.so/58829a768b8847b9be4ae4ecfb39e673">공유 노션</a></li>
