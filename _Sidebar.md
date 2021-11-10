@@ -18,7 +18,7 @@
 </ul>
 <h1>📝 명세서</h1>
   <li><a href="https://www.figma.com/file/Jnu0QBCLdbRJ94G5jhzl8F/%EB%8F%99%EB%84%A4%ED%9B%84%EA%B8%B0?node-id=0%3A1">디자인 명세서</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/ERD">ERD</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/MongoDB Diagram">MongoDB Diagram</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/인프라-구조">인프라 구조</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/프로젝트-폴더-구조">프로젝트 폴더 구조</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/API-명세서">API 명세서</a></li>
