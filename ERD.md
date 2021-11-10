@@ -1,24 +1,7 @@
 - 그림
-![group_project (1)](https://user-images.githubusercontent.com/31230442/139237196-f7c8b17b-669f-48b0-afe0-9ace8e455e14.png)
-- 테이블
-  - User : 사용자 정보 저장
-    - Column: id(PK), oauth_platform_email(NN), residence(NN)
-  - Rate : 지역 평점 정보 저장 테이블
-    - Column: id(PK), user_id(FK), safety_rate(NN), traffic_rate(NN), food_rate(NN), enter_rate(NN), residence(동 단위)(NN), postscript
-  - Article: 게시글 정보 테이블
-    - Column: id(PK), user_id(FK), content(NN)
-  - Image: 게시글 이미지 테이블
-    - Column: id(PK), Article_id(FK), url(NN) 
-  - Category: 게시글 카테고리 테이블
-    - Column: id(PK), Article_id(FK), category(NN)
-- 기능 명세
-  - User는 oauth 기반 로그인을 할 수 있다.
-  - User는 거주지에 대한 평점을 매길 수 있다.(6개월 1회)
-  - User는 거주지에 대한 N개의 게시글을 남길 수 있다.
-  - 게시글에는 관련 이미지를 3개까지 첨부할 수 있다.
-  - 게시글은 관련 카테고리를 최대 3개까지 설정할 수 있다.
-- Associations
-  - User - Rate (1:N)
-  - User - Article (1:N) 
-  - Article - Image (1:N)
-  - Article - Category (1:N)
+![blog-알고리즘 기본 drawio](https://user-images.githubusercontent.com/31230442/141082477-9858332c-40d0-4b0e-afc5-fef90d588af7.png)
+
+- 개요
+  - MongoDB 기반 구축
+- 각 Collection 설명
+  - 추후 업데이트
