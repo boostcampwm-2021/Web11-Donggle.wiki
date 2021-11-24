@@ -79,4 +79,8 @@
 <ul>
     <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/사용-기술">사용 기술</a></li>
 </ul>
+<h1>Exibition Notion</h1>
+<ul>
+    <li><a href="https://www.notion.so/15-30-Web11-Donggle-d5df9c3cb5ea4e558c786f687decbd5a">우리의 노력</a></li>
+</ul>
 </ul>
