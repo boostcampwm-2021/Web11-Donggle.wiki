@@ -21,7 +21,7 @@
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/MongoDB Diagram">MongoDB Diagram</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/인프라-구조">인프라 구조</a></li>
   <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/프로젝트-폴더-구조">프로젝트 폴더 구조</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/WEB11/wiki/API-명세서">API 명세서</a></li>
+  <li><a href="https://boost.boost-donggle.kro.kr/api-doc">API 명세서</a></li>
 <ul>
 </ul>
 <h1>🗂 백로그</h1>
