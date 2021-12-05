@@ -73,7 +73,7 @@
 </ul>
 <h1>✍️ 학습 자료</h1>
 <ul>
-  <li><a href="https://www.notion.so/58829a768b8847b9be4ae4ecfb39e673">공유 노션</a></li>
+  <li><a href="https://www.notion.so/7ccfcd454cd247ebbe1b4b4ed54fa245?v=f1ba924a079949ce9544129c02c2c788">공유 노션</a></li>
 </ul>
 <h1>🚀 기술 스택</h1>
 <ul>
